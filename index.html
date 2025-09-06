@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Project2</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Interactive Frontend Demo</h1>
+            <p>Explore the quiz card, image gallery, and email validation form below</p>
+        </header>
+
+        <!-- Quiz Card Section -->
+        <section class="quiz-section">
+            <h2>Interactive Quiz Card</h2>
+            <div class="quiz-card">
+                <div class="question">
+                    <h3>What is the main difference between front-end and back-end development?</h3>
+                </div>
+                <div class="answer" id="answer">
+                    <p> Front-end development focuses on the user interface and experience (what users see and interact with), 
+                        while back-end development handles the server, database, and application logic that power the front-end.</p>
+                </div>
+                <button class="quiz-btn" id="quizBtn">Show Answer</button>
+            </div>
+        </section>
+
+        <!-- Image Gallery Section -->
+        <section class="gallery-section">
+            <h2>Responsive Image Gallery</h2>
+            <div class="image-gallery">
+                <div class="gallery-item">
+                    <img src="assets/images/Baitul%20Muqaddas.jpg" alt="Baitul Muqaddas">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/Banf%20national%20park.webp" alt="Banff National Park">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/faisal%20masjid.webp" alt="Faisal Masjid">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/great%20wall%20of%20china.jpg" alt="Great Wall of China">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/Makkah%20Saudi%20Arabia.webp" alt="Makkah Saudi Arabia">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/Mazar%20i%20Shareef%20Afghanistan.webp" alt="Mazar i Shareef Afghanistan">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/_b987b5ae-2f36-4d17-8bf3-f111267b6fe1.jpg" alt="Landmark 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/_d782367e-2c17-446e-9970-f230d203a7a8.jpg" alt="Landmark 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/_f26efb46-37f7-4d65-91c9-83b0b15ea499.jpg" alt="Landmark 3">
+                </div>
+            </div>
+        </section>
+
+        <!-- Email Form Section -->
+        <section class="form-section">
+            <h2>Email Validation Form</h2>
+            <form class="email-form" id="emailForm">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address">
+                    <div class="error-message" id="errorMessage">Please enter a valid email.</div>
+                </div>
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Debug script to check image loading
+        console.log('Debug: Checking image paths...');
+        const images = document.querySelectorAll('.gallery-item img');
+        images.forEach((img, index) => {
+            console.log(`Image ${index + 1}: ${img.src}`);
+            console.log(`Image ${index + 1} complete: ${img.complete}`);
+        });
+    </script>
+</body>
+</html>
